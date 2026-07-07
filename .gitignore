@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Database
+*.sqlite
+*.db
+
+# Config / Environment
+.env
+last_alert.json
+
+# Archives
+*.zip
+*.tar.gz
